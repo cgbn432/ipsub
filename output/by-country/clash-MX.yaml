@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇾 CY 01 - sub
+- name: 🇲🇽 MX 01 - sub
   type: ss
-  server: 45.15.168.192
-  port: 53844
-  cipher: aes-256-gcm
-  password: YlRC1gM26W2b9DrNGuW7Ol+6D3yZkF2uMLfT1DTGPiM=
+  server: 147.78.1.170
+  port: 16670
+  cipher: aes-128-gcm
+  password: x4The06KGvUxCwzGHfyc061zlpsUXtvg
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇾 CY 01 - sub
+  - 🇲🇽 MX 01 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇾 CY 01 - sub
+  - 🇲🇽 MX 01 - sub
 rules:
 - MATCH,PROXIES

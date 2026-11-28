@@ -6,24 +6,24 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - sub
   type: ss
-  server: 108.181.121.178
-  port: 443
+  server: 85.155.226.213
+  port: 2089
   cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - sub
   type: ss
   server: S23.fusetea.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
+  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 03 - sub
   type: ss
-  server: 85.155.226.213
-  port: 2089
+  server: 108.181.121.178
+  port: 443
   cipher: chacha20-ietf-poly1305
-  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
+  password: WSyL4XTwNsdv
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 04 - sub
   type: ss
@@ -37,21 +37,21 @@ proxies:
   server: S23.fusetea.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 06 - sub
-  type: ss
-  server: 85.155.226.213
-  port: 2089
-  cipher: chacha20-ietf-poly1305
   password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 07 - sub
+- name: 🇪🇸 西班牙 (Spain) 06 - sub
   type: ss
   server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 07 - sub
+  type: ss
+  server: s23.fusetea.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 08 - sub
   type: ss

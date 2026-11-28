@@ -6,25 +6,27 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - sub
   type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  server: 194.87.69.12
+  port: 18443
+  cipher: aes-256-gcm
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 02 - sub
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 03 - sub
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 03 - sub
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aszbk-ru-78dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 04 - sub
   type: ss
   server: 194.87.69.12
@@ -33,19 +35,17 @@ proxies:
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 05 - sub
-  type: vless
-  server: 136.148.83.69
-  port: 443
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
+  type: ss
+  server: 185.22.152.168
+  port: 18443
+  cipher: aes-256-gcm
+  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: szqbx-ru-77dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 06 - sub
   type: vless
   server: 136.148.83.69
   port: 443
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
+  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
   udp: true
   tls: true
   skip-cert-verify: true
@@ -61,55 +61,13 @@ proxies:
   servername: aszbk-ru-78dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 08 - sub
   type: vless
-  server: 136.148.83.71
+  server: 136.148.83.70
   port: 443
   uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 09 - sub
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 10 - sub
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 11 - sub
-  type: ss
-  server: 185.22.152.168
-  port: 18443
-  cipher: aes-256-gcm
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 12 - sub
-  type: vless
-  server: 147.45.175.81
-  port: 443
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xsru2.freeddns.org
-  network: ws
-  ws-opts:
-    path: /wsru
-    headers:
-      Host: xsru2.freeddns.org
-- name: 🇷🇺 俄罗斯 (Russia) 13 - sub
-  type: ss
-  server: 194.87.69.12
-  port: 18443
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-  udp: true
+  servername: aszbk-ru-78dc.my-fade.cloud
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,11 +81,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - sub
   - 🇷🇺 俄罗斯 (Russia) 07 - sub
   - 🇷🇺 俄罗斯 (Russia) 08 - sub
-  - 🇷🇺 俄罗斯 (Russia) 09 - sub
-  - 🇷🇺 俄罗斯 (Russia) 10 - sub
-  - 🇷🇺 俄罗斯 (Russia) 11 - sub
-  - 🇷🇺 俄罗斯 (Russia) 12 - sub
-  - 🇷🇺 俄罗斯 (Russia) 13 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -141,10 +94,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - sub
   - 🇷🇺 俄罗斯 (Russia) 07 - sub
   - 🇷🇺 俄罗斯 (Russia) 08 - sub
-  - 🇷🇺 俄罗斯 (Russia) 09 - sub
-  - 🇷🇺 俄罗斯 (Russia) 10 - sub
-  - 🇷🇺 俄罗斯 (Russia) 11 - sub
-  - 🇷🇺 俄罗斯 (Russia) 12 - sub
-  - 🇷🇺 俄罗斯 (Russia) 13 - sub
 rules:
 - MATCH,PROXIES
