@@ -16,14 +16,42 @@ proxies:
   server: 107.181.155.27
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: gE-xKyJBjelgHz2-vjexshOhTuxG-0h7
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 03 - sub
+  type: vless
+  server: 37.32.44.76
+  port: 443
+  uuid: deadfa24-decd-53ed-b188-17df774f2c56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: asset.aparat.com
+  network: ws
+  ws-opts:
+    path: /pl/tr/10/l/w/7c2ie+VcbhljCIE9
+    headers:
+      Host: vod.ufduiudud.site
+- name: 🇹🇷 土耳其 (Turkey) 04 - sub
   type: ss
   server: 107.181.155.27
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  password: gE-xKyJBjelgHz2-vjexshOhTuxG-0h7
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 05 - sub
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 06 - sub
+  type: ss
+  server: tr.subscriptionservice.ir
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: gE-xKyJBjelgHz2-vjexshOhTuxG-0h7
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -33,6 +61,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
   - 🇹🇷 土耳其 (Turkey) 03 - sub
+  - 🇹🇷 土耳其 (Turkey) 04 - sub
+  - 🇹🇷 土耳其 (Turkey) 05 - sub
+  - 🇹🇷 土耳其 (Turkey) 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,5 +72,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
   - 🇹🇷 土耳其 (Turkey) 03 - sub
+  - 🇹🇷 土耳其 (Turkey) 04 - sub
+  - 🇹🇷 土耳其 (Turkey) 05 - sub
+  - 🇹🇷 土耳其 (Turkey) 06 - sub
 rules:
 - MATCH,PROXIES
