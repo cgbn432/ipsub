@@ -16,32 +16,16 @@ proxies:
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
   udp: true
 - name: 🇷🇺 俄罗斯 (Russia) 03 - sub
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 04 - sub
   type: ss
   server: 194.87.69.12
   port: 18443
   cipher: aes-256-gcm
   password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - sub
-  type: ss
-  server: 185.22.152.168
-  port: 18443
-  cipher: aes-256-gcm
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 06 - sub
+- name: 🇷🇺 俄罗斯 (Russia) 04 - sub
   type: vless
   server: 136.148.83.69
   port: 443
@@ -50,16 +34,48 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: szqbx-ru-77dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 05 - sub
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 06 - sub
+  type: vless
+  server: 185.189.195.19
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
 - name: 🇷🇺 俄罗斯 (Russia) 07 - sub
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 08 - sub
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 09 - sub
+  type: vless
+  server: 136.148.83.71
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 10 - sub
   type: vless
   server: 136.148.83.70
   port: 443
@@ -68,6 +84,41 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: aszbk-ru-78dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 11 - sub
+  type: ss
+  server: 185.22.152.168
+  port: 18443
+  cipher: aes-256-gcm
+  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 12 - sub
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 13 - sub
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 14 - sub
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
+  udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 15 - sub
+  type: ss
+  server: 130.49.189.158
+  port: 43558
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +132,13 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - sub
   - 🇷🇺 俄罗斯 (Russia) 07 - sub
   - 🇷🇺 俄罗斯 (Russia) 08 - sub
+  - 🇷🇺 俄罗斯 (Russia) 09 - sub
+  - 🇷🇺 俄罗斯 (Russia) 10 - sub
+  - 🇷🇺 俄罗斯 (Russia) 11 - sub
+  - 🇷🇺 俄罗斯 (Russia) 12 - sub
+  - 🇷🇺 俄罗斯 (Russia) 13 - sub
+  - 🇷🇺 俄罗斯 (Russia) 14 - sub
+  - 🇷🇺 俄罗斯 (Russia) 15 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,5 +152,12 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - sub
   - 🇷🇺 俄罗斯 (Russia) 07 - sub
   - 🇷🇺 俄罗斯 (Russia) 08 - sub
+  - 🇷🇺 俄罗斯 (Russia) 09 - sub
+  - 🇷🇺 俄罗斯 (Russia) 10 - sub
+  - 🇷🇺 俄罗斯 (Russia) 11 - sub
+  - 🇷🇺 俄罗斯 (Russia) 12 - sub
+  - 🇷🇺 俄罗斯 (Russia) 13 - sub
+  - 🇷🇺 俄罗斯 (Russia) 14 - sub
+  - 🇷🇺 俄罗斯 (Russia) 15 - sub
 rules:
 - MATCH,PROXIES
