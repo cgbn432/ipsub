@@ -19,30 +19,6 @@ proxies:
       Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 02 - sub
   type: vless
-  server: in.smrtai.top
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 03 - sub
-  type: vless
-  server: in.smrtai.top
-  port: 443
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04 - sub
-  type: vless
   server: 13.140.56.100
   port: 14430
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
@@ -54,7 +30,7 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 05 - sub
+- name: 🇮🇳 印度 (India) 03 - sub
   type: vless
   server: 178.212.35.198
   port: 443
@@ -66,7 +42,19 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 06 - sub
+- name: 🇮🇳 印度 (India) 04 - sub
+  type: vless
+  server: in.smrtai.top
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 05 - sub
   type: vless
   server: 13.140.56.100
   port: 14430
@@ -79,6 +67,15 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 06 - sub
+  type: vless
+  server: 185.67.126.88
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
 - name: 🇮🇳 印度 (India) 07 - sub
   type: vless
   server: 13.140.56.100
@@ -94,15 +91,6 @@ proxies:
       Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 08 - sub
   type: vless
-  server: 185.67.126.88
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇮🇳 印度 (India) 09 - sub
-  type: vless
   server: 13.140.56.100
   port: 14430
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
@@ -114,7 +102,26 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 09 - sub
+  type: vless
+  server: in.smrtai.top
+  port: 443
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+  servername: www.cloudflare.com
+  client-fingerprint: random
 - name: 🇮🇳 印度 (India) 10 - sub
+  type: ss
+  server: 64.227.160.216
+  port: 12502
+  cipher: aes-128-gcm
+  password: Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH
+  udp: true
+- name: 🇮🇳 印度 (India) 11 - sub
   type: vless
   server: 13.140.56.100
   port: 14430
@@ -142,6 +149,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 08 - sub
   - 🇮🇳 印度 (India) 09 - sub
   - 🇮🇳 印度 (India) 10 - sub
+  - 🇮🇳 印度 (India) 11 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -157,5 +165,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 08 - sub
   - 🇮🇳 印度 (India) 09 - sub
   - 🇮🇳 印度 (India) 10 - sub
+  - 🇮🇳 印度 (India) 11 - sub
 rules:
 - MATCH,PROXIES

@@ -6,17 +6,17 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - sub
   type: ss
-  server: 108.181.121.178
+  server: 108.181.121.170
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  password: qItG8SueYQcP
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - sub
   type: ss
-  server: 108.181.71.154
-  port: 15996
-  cipher: aes-128-gcm
-  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 03 - sub
   type: ss
@@ -27,17 +27,17 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 04 - sub
   type: ss
-  server: 108.181.121.170
+  server: 108.181.121.178
   port: 443
   cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  password: WSyL4XTwNsdv
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 05 - sub
   type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
+  server: 108.181.71.154
+  port: 15996
+  cipher: aes-128-gcm
+  password: 9nuIW2JNgI3NGCl6rrVSIFd2ygog+KNB
   udp: true
 proxy-groups:
 - name: PROXIES
