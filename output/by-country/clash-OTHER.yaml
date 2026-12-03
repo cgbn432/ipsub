@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - sub
   type: vless
-  server: 104.21.219.160
+  server: 104.16.10.2
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -15,52 +15,24 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - sub
   type: vless
-  server: 188.114.97.1
+  server: 8.47.69.0
   port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: institutes-creativity-cards-affairs.trycloudflare.com
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /vl-53580685
     headers:
-      Host: orc.a56.me
+      Host: institutes-creativity-cards-affairs.trycloudflare.com
 - name: 🌐 其他地区 (Other) 03 - sub
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - sub
-  type: vless
-  server: 104.17.50.53
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - sub
   type: vless
   server: 172.64.155.209
   port: 443
@@ -74,6 +46,34 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 04 - sub
+  type: vless
+  server: 104.19.33.25
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 05 - sub
+  type: vless
+  server: 188.114.97.1
+  port: 443
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: orc.a56.me
+  network: ws
+  ws-opts:
+    path: /cdnws
+    headers:
+      Host: orc.a56.me
 - name: 🌐 其他地区 (Other) 06 - sub
   type: vless
   server: 104.21.219.160
@@ -102,61 +102,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 08 - sub
-  type: vless
-  server: chatgpt.com
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 09 - sub
-  type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 10 - sub
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 11 - sub
-  type: vless
-  server: 104.16.111.202
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
@@ -169,10 +114,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - sub
   - 🌐 其他地区 (Other) 06 - sub
   - 🌐 其他地区 (Other) 07 - sub
-  - 🌐 其他地区 (Other) 08 - sub
-  - 🌐 其他地区 (Other) 09 - sub
-  - 🌐 其他地区 (Other) 10 - sub
-  - 🌐 其他地区 (Other) 11 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -185,9 +126,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - sub
   - 🌐 其他地区 (Other) 06 - sub
   - 🌐 其他地区 (Other) 07 - sub
-  - 🌐 其他地区 (Other) 08 - sub
-  - 🌐 其他地区 (Other) 09 - sub
-  - 🌐 其他地区 (Other) 10 - sub
-  - 🌐 其他地区 (Other) 11 - sub
 rules:
 - MATCH,PROXIES

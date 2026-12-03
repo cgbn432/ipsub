@@ -5,32 +5,29 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - sub
-  type: ss
-  server: t.shadowcrow.ir
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
+  type: vless
+  server: v2new.nimbaha9.ir
+  port: 8080
+  uuid: 89957791-e6ac-4c07-a2b2-ea0af997a433
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - sub
-  type: ss
-  server: 64.49.13.137
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
-  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /XDS45
+    headers:
+      Host: v2new.nimbaha9.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - sub
-  - 🇹🇷 土耳其 (Turkey) 02 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - sub
-  - 🇹🇷 土耳其 (Turkey) 02 - sub
 rules:
 - MATCH,PROXIES

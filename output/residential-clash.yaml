@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇷🇴 RO 01 - sub
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
   type: ss
-  server: 82.152.132.211
-  port: 8044
+  server: glance.asuscomm.com
+  port: 10099
   cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  password: '12242'
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇷🇴 RO 01 - sub
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇴 RO 01 - sub
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
 rules:
 - MATCH,PROXIES
