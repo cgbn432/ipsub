@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: ios
+  client-fingerprint: edge
 - name: 🇪🇸 西班牙 (Spain) 02 - sub
   type: vless
   server: 212.227.235.66
@@ -27,34 +27,22 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇪🇸 西班牙 (Spain) 03 - sub
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 04 - sub
-  type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: edge
-- name: 🇪🇸 西班牙 (Spain) 05 - sub
   type: ss
   server: 108.181.121.178
   port: 443
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 06 - sub
+- name: 🇪🇸 西班牙 (Spain) 04 - sub
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 05 - sub
   type: vless
   server: 212.227.235.66
   port: 2053
@@ -65,7 +53,14 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: safari
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 06 - sub
+  type: ss
+  server: 108.181.121.170
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
 - name: 🇪🇸 西班牙 (Spain) 07 - sub
   type: vless
   server: 212.227.235.66
@@ -77,26 +72,19 @@ proxies:
   reality-opts:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
   servername: www.apple.com
-  client-fingerprint: chrome
+  client-fingerprint: ios
 - name: 🇪🇸 西班牙 (Spain) 08 - sub
-  type: ss
-  server: 108.181.121.170
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 09 - sub
   type: vless
-  server: 212.227.235.66
-  port: 2053
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
+  server: 196.242.3.9
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-  servername: www.apple.com
-  client-fingerprint: firefox
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -110,7 +98,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 06 - sub
   - 🇪🇸 西班牙 (Spain) 07 - sub
   - 🇪🇸 西班牙 (Spain) 08 - sub
-  - 🇪🇸 西班牙 (Spain) 09 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -124,6 +111,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 06 - sub
   - 🇪🇸 西班牙 (Spain) 07 - sub
   - 🇪🇸 西班牙 (Spain) 08 - sub
-  - 🇪🇸 西班牙 (Spain) 09 - sub
 rules:
 - MATCH,PROXIES
