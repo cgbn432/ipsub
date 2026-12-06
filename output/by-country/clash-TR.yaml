@@ -12,20 +12,6 @@ proxies:
   password: JU2q16VbzePsdasZEbPXWT
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - sub
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - sub
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - sub
   type: vless
   server: 188.132.174.237
   port: 44309
@@ -40,8 +26,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
-  - 🇹🇷 土耳其 (Turkey) 03 - sub
-  - 🇹🇷 土耳其 (Turkey) 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,7 +33,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
-  - 🇹🇷 土耳其 (Turkey) 03 - sub
-  - 🇹🇷 土耳其 (Turkey) 04 - sub
 rules:
 - MATCH,PROXIES
