@@ -17,17 +17,26 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
+- name: 🇫🇮 FI 02 - sub
+  type: ss
+  server: 157.180.117.29
+  port: 51011
+  cipher: chacha20-ietf-poly1305
+  password: 2c0OXgot8N3Xx6EzhScuw1XKsKT7dSjr
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇫🇮 FI 01 - sub
+  - 🇫🇮 FI 02 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇮 FI 01 - sub
+  - 🇫🇮 FI 02 - sub
 rules:
 - MATCH,PROXIES
