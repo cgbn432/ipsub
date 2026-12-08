@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - sub
   type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 02 - sub
-  type: vless
-  server: 172.64.146.66
+  server: 8.6.112.86
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -31,21 +17,7 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - sub
-  type: vless
-  server: 104.21.74.169
-  port: 443
-  uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: net-v.bitfabric.cam
-  network: ws
-  ws-opts:
-    path: /c97ad0fae176
-    headers:
-      Host: net-v.bitfabric.cam
-- name: 🌐 其他地区 (Other) 04 - sub
+- name: 🌐 其他地区 (Other) 02 - sub
   type: vless
   server: 104.21.52.198
   port: 443
@@ -59,21 +31,20 @@ proxies:
     path: /
     headers:
       Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 05 - sub
+- name: 🌐 其他地区 (Other) 03 - sub
   type: vless
-  server: data.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: data.plumstatic.com
   network: ws
   ws-opts:
-    path: /ws
+    path: /
     headers:
-      Host: data.plumstatic.com
-- name: 🌐 其他地区 (Other) 06 - sub
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 04 - sub
   type: vless
   server: 172.67.203.93
   port: 443
@@ -87,6 +58,32 @@ proxies:
     path: /
     headers:
       Host: gemini.mrparazit.dev
+- name: 🌐 其他地区 (Other) 05 - sub
+  type: vless
+  server: 104.19.229.21
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 06 - sub
+  type: vless
+  server: 104.18.30.133
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
