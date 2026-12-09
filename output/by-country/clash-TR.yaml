@@ -9,11 +9,11 @@ proxies:
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - sub
   type: ss
-  server: tr.subscriptionservice.ir
+  server: 107.161.174.215
   port: 2089
   cipher: chacha20-ietf-poly1305
   password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
