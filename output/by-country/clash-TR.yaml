@@ -6,12 +6,47 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - sub
   type: ss
+  server: 107.161.174.215
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - sub
+  type: vless
+  server: 45.141.148.251
+  port: 2087
+  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.141.148.251
+  network: ws
+  ws-opts:
+    path: /yt-28aa510a
+    headers:
+      Host: 45.141.148.251
+- name: 🇹🇷 土耳其 (Turkey) 03 - sub
+  type: ss
+  server: 107.161.174.215
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - sub
+  type: ss
   server: tr.subscriptionservice.ir
   port: 2089
   cipher: chacha20-ietf-poly1305
   password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 02 - sub
+- name: 🇹🇷 土耳其 (Turkey) 05 - sub
+  type: ss
+  server: 107.161.174.215
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 06 - sub
   type: ss
   server: 107.161.174.215
   port: 2089
@@ -25,6 +60,10 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
+  - 🇹🇷 土耳其 (Turkey) 03 - sub
+  - 🇹🇷 土耳其 (Turkey) 04 - sub
+  - 🇹🇷 土耳其 (Turkey) 05 - sub
+  - 🇹🇷 土耳其 (Turkey) 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +71,9 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
+  - 🇹🇷 土耳其 (Turkey) 03 - sub
+  - 🇹🇷 土耳其 (Turkey) 04 - sub
+  - 🇹🇷 土耳其 (Turkey) 05 - sub
+  - 🇹🇷 土耳其 (Turkey) 06 - sub
 rules:
 - MATCH,PROXIES

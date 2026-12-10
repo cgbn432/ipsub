@@ -1,0 +1,47 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇫🇮 FI 01 - sub
+  type: ss
+  server: fnq1.sublinkplas.ir
+  port: 53731
+  cipher: chacha20-ietf-poly1305
+  password: zaj3Rk08lm9OOZbRSnx-cuAt6aszK_Il
+  udp: true
+- name: 🇫🇮 FI 02 - sub
+  type: ss
+  server: 157.180.117.29
+  port: 51011
+  cipher: chacha20-ietf-poly1305
+  password: YH7_2WLfwscp4zUyNmEiRMqSXs4e3gaS
+  udp: true
+- name: 🇫🇮 FI 03 - sub
+  type: vless
+  server: ser4.plasmoon.ir
+  port: 2070
+  uuid: 3bbc8a66-da16-4118-8280-091a9477e7bc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: tun2.plasmoon.ir
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇫🇮 FI 01 - sub
+  - 🇫🇮 FI 02 - sub
+  - 🇫🇮 FI 03 - sub
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇫🇮 FI 01 - sub
+  - 🇫🇮 FI 02 - sub
+  - 🇫🇮 FI 03 - sub
+rules:
+- MATCH,PROXIES
