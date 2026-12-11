@@ -5,32 +5,30 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - sub
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  type: vless
+  server: 87.242.94.131
+  port: 443
+  uuid: 1e1a1216-b8da-4503-893a-03ab5ddaa38e
   udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 02 - sub
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.teplomontag.xyz
+  network: ws
+  ws-opts:
+    path: /checkout/step/mO68knIaNX70
+    headers:
+      Host: teplomontag.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - sub
-  - 🇷🇺 俄罗斯 (Russia) 02 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - sub
-  - 🇷🇺 俄罗斯 (Russia) 02 - sub
 rules:
 - MATCH,PROXIES
