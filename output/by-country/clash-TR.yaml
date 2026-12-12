@@ -6,32 +6,25 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - sub
   type: ss
-  server: 89.47.201.124
-  port: 6464
+  server: tr.subscriptionservice.ir
+  port: 2089
   cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - sub
   type: ss
-  server: netherlandemg.zeromusix.top
-  port: 6464
+  server: tr.subscriptionservice.ir
+  port: 2089
   cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 03 - sub
-  type: vless
-  server: 104.17.116.71
-  port: 8443
-  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
+  type: ss
+  server: 45.92.219.110
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ztzo10e1uczs.pasargad7.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-0
-    headers:
-      Host: ztzo10e1uczs.pasargad7.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
