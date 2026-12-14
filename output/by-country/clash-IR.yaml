@@ -6,10 +6,17 @@ log-level: info
 proxies:
 - name: 🇮🇷 IR 01 - sub
   type: ss
+  server: 86.54.42.241
+  port: 48768
+  cipher: aes-128-gcm
+  password: RY/9NwSEWWyFtWkRFMSS7vyy/K/6kFcrp6/3fK1dtLI=
+  udp: true
+- name: 🇮🇷 IR 02 - sub
+  type: ss
   server: 272727-uwbsbshsusu-2880000000.kafsh-topakin.ir
   port: 48768
   cipher: aes-128-gcm
-  password: yjKmIwJt3VlTKkMZ1h3uCRPqw20rfiva1xFYBzJdhN8=
+  password: RY/9NwSEWWyFtWkRFMSS7vyy/K/6kFcrp6/3fK1dtLI=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇷 IR 01 - sub
+  - 🇮🇷 IR 02 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇷 IR 01 - sub
+  - 🇮🇷 IR 02 - sub
 rules:
 - MATCH,PROXIES
