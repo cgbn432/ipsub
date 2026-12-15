@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 LT 01 - sub",
-        "🇱🇹 LT 02 - sub"
+        "🇹🇯 TJ 01 - sub",
+        "🇹🇯 TJ 02 - sub",
+        "🇹🇯 TJ 03 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 LT 01 - sub",
-        "🇱🇹 LT 02 - sub"
+        "🇹🇯 TJ 01 - sub",
+        "🇹🇯 TJ 02 - sub",
+        "🇹🇯 TJ 03 - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },
