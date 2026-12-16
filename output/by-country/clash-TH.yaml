@@ -5,26 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - sub
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇭 TH 02 - sub
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 03 - sub
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -37,19 +17,39 @@ proxies:
     path: /zaya
     headers:
       Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 TH 04 - sub
+- name: 🇹🇭 TH 02 - sub
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /yay
+    path: /hag
     headers:
-      Host: d37bawnvqx75hf.cloudfront.net
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 TH 03 - sub
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 04 - sub
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 05 - sub
   type: vless
   server: aisplay.ais.co.th
@@ -64,6 +64,13 @@ proxies:
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 TH 06 - sub
+  type: ss
+  server: 158.173.247.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 07 - sub
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -76,32 +83,32 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 07 - sub
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /hag
-    headers:
-      Host: dqui7e5fwurxg.cloudfront.net
 - name: 🇹🇭 TH 08 - sub
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ggf
+    path: /yay
     headers:
-      Host: dz1wsoabehhmc.cloudfront.net
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 09 - sub
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -115,6 +122,7 @@ proxy-groups:
   - 🇹🇭 TH 06 - sub
   - 🇹🇭 TH 07 - sub
   - 🇹🇭 TH 08 - sub
+  - 🇹🇭 TH 09 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -128,5 +136,6 @@ proxy-groups:
   - 🇹🇭 TH 06 - sub
   - 🇹🇭 TH 07 - sub
   - 🇹🇭 TH 08 - sub
+  - 🇹🇭 TH 09 - sub
 rules:
 - MATCH,PROXIES

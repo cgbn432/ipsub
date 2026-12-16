@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - sub"
+        "🇧🇩 BD 01 - sub",
+        "🇧🇩 BD 02 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - sub"
+        "🇧🇩 BD 01 - sub",
+        "🇧🇩 BD 02 - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },

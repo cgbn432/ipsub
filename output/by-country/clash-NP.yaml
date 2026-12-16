@@ -25,8 +25,63 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 147.136.86.6
 - name: 🇳🇵 NP 03 - sub
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 04 - sub
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 05 - sub
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 06 - sub
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 07 - sub
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 147.136.86.6
+- name: 🇳🇵 NP 08 - sub
   type: vmess
   server: 147.136.86.6
   port: 11371
@@ -45,6 +100,11 @@ proxy-groups:
   - 🇳🇵 NP 01 - sub
   - 🇳🇵 NP 02 - sub
   - 🇳🇵 NP 03 - sub
+  - 🇳🇵 NP 04 - sub
+  - 🇳🇵 NP 05 - sub
+  - 🇳🇵 NP 06 - sub
+  - 🇳🇵 NP 07 - sub
+  - 🇳🇵 NP 08 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -53,5 +113,10 @@ proxy-groups:
   - 🇳🇵 NP 01 - sub
   - 🇳🇵 NP 02 - sub
   - 🇳🇵 NP 03 - sub
+  - 🇳🇵 NP 04 - sub
+  - 🇳🇵 NP 05 - sub
+  - 🇳🇵 NP 06 - sub
+  - 🇳🇵 NP 07 - sub
+  - 🇳🇵 NP 08 - sub
 rules:
 - MATCH,PROXIES
