@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇱🇻 LV 01 - sub
   type: vmess
-  server: 87.82.206.15
-  port: 11371
+  server: 87.82.206.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.15
+  servername: ''
 - name: 🇱🇻 LV 02 - sub
   type: vmess
   server: 87.82.206.17
@@ -28,28 +28,6 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 03 - sub
   type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 04 - sub
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 05 - sub
-  type: vmess
   server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,61 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 06 - sub
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 07 - sub
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 08 - sub
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 09 - sub
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 10 - sub
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,13 +45,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - sub
   - 🇱🇻 LV 02 - sub
   - 🇱🇻 LV 03 - sub
-  - 🇱🇻 LV 04 - sub
-  - 🇱🇻 LV 05 - sub
-  - 🇱🇻 LV 06 - sub
-  - 🇱🇻 LV 07 - sub
-  - 🇱🇻 LV 08 - sub
-  - 🇱🇻 LV 09 - sub
-  - 🇱🇻 LV 10 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,12 +53,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - sub
   - 🇱🇻 LV 02 - sub
   - 🇱🇻 LV 03 - sub
-  - 🇱🇻 LV 04 - sub
-  - 🇱🇻 LV 05 - sub
-  - 🇱🇻 LV 06 - sub
-  - 🇱🇻 LV 07 - sub
-  - 🇱🇻 LV 08 - sub
-  - 🇱🇻 LV 09 - sub
-  - 🇱🇻 LV 10 - sub
 rules:
 - MATCH,PROXIES
