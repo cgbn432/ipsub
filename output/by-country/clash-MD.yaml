@@ -17,12 +17,19 @@ proxies:
   servername: ''
 - name: 🇲🇩 MD 02 - sub
   type: ss
-  server: 158.173.196.73
+  server: leviko-md1474.shopingggg.ir
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇲🇩 MD 03 - sub
+  type: ss
+  server: 158.173.196.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇩 MD 04 - sub
   type: ss
   server: 158.173.196.73
   port: 19999
@@ -37,6 +44,7 @@ proxy-groups:
   - 🇲🇩 MD 01 - sub
   - 🇲🇩 MD 02 - sub
   - 🇲🇩 MD 03 - sub
+  - 🇲🇩 MD 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +53,6 @@ proxy-groups:
   - 🇲🇩 MD 01 - sub
   - 🇲🇩 MD 02 - sub
   - 🇲🇩 MD 03 - sub
+  - 🇲🇩 MD 04 - sub
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,36 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - sub"
+        "🇧🇩 BD 01 - sub",
+        "🇧🇩 BD 02 - sub",
+        "🇧🇩 BD 03 - sub",
+        "🇧🇩 BD 04 - sub",
+        "🇧🇩 BD 05 - sub",
+        "🇧🇩 BD 06 - sub",
+        "🇧🇩 BD 07 - sub",
+        "🇧🇩 BD 08 - sub",
+        "🇧🇩 BD 09 - sub",
+        "🇧🇩 BD 10 - sub",
+        "🇧🇩 BD 11 - sub",
+        "🇧🇩 BD 12 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - sub"
+        "🇧🇩 BD 01 - sub",
+        "🇧🇩 BD 02 - sub",
+        "🇧🇩 BD 03 - sub",
+        "🇧🇩 BD 04 - sub",
+        "🇧🇩 BD 05 - sub",
+        "🇧🇩 BD 06 - sub",
+        "🇧🇩 BD 07 - sub",
+        "🇧🇩 BD 08 - sub",
+        "🇧🇩 BD 09 - sub",
+        "🇧🇩 BD 10 - sub",
+        "🇧🇩 BD 11 - sub",
+        "🇧🇩 BD 12 - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },

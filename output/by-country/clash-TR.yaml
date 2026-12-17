@@ -26,20 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 03 - sub
-  type: ss
-  server: 185.93.68.214
-  port: 2053
-  cipher: 2022-blake3-aes-128-gcm
-  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - sub
-  type: ss
-  server: tr.subscriptionservice.ir
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,8 +33,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
-  - 🇹🇷 土耳其 (Turkey) 03 - sub
-  - 🇹🇷 土耳其 (Turkey) 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -56,7 +40,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - sub
   - 🇹🇷 土耳其 (Turkey) 02 - sub
-  - 🇹🇷 土耳其 (Turkey) 03 - sub
-  - 🇹🇷 土耳其 (Turkey) 04 - sub
 rules:
 - MATCH,PROXIES
