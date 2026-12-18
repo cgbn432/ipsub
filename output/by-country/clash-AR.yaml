@@ -6,19 +6,26 @@ log-level: info
 proxies:
 - name: 🇦🇷 AR 01 - sub
   type: ss
-  server: 89.40.166.18
+  server: 149.22.83.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 02 - sub
   type: ss
-  server: 89.40.166.9
+  server: 89.40.166.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 03 - sub
+  type: ss
+  server: 89.40.166.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇷 AR 04 - sub
   type: ss
   server: 149.22.83.129
   port: 19999
@@ -33,6 +40,7 @@ proxy-groups:
   - 🇦🇷 AR 01 - sub
   - 🇦🇷 AR 02 - sub
   - 🇦🇷 AR 03 - sub
+  - 🇦🇷 AR 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -41,5 +49,6 @@ proxy-groups:
   - 🇦🇷 AR 01 - sub
   - 🇦🇷 AR 02 - sub
   - 🇦🇷 AR 03 - sub
+  - 🇦🇷 AR 04 - sub
 rules:
 - MATCH,PROXIES
