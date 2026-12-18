@@ -23,19 +23,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇪 EE 03 - sub
-  type: vless
-  server: ee22.tcpdoor.net
-  port: 443
-  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
+  type: ss
+  server: 158.173.197.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ee22.tcpdoor.net
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: ee22.tcpdoor.net
 - name: 🇪🇪 EE 04 - sub
   type: ss
   server: 5.253.176.70
