@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
+- name: 🇮🇷 IR 01 - sub
   type: ss
-  server: 115.161.136.145
-  port: 10099
+  server: tunel.new.admni.ir
+  port: 1122
   cipher: chacha20-ietf-poly1305
-  password: '12242'
+  password: AdQrwvuiIqPfzoG9nLJvY5LzQH_nIqfi
   udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
+  - 🇮🇷 IR 01 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
+  - 🇮🇷 IR 01 - sub
 rules:
 - MATCH,PROXIES
