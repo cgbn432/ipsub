@@ -44,6 +44,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇪🇬 EG 05 - sub
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 06 - sub
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +75,8 @@ proxy-groups:
   - 🇪🇬 EG 02 - sub
   - 🇪🇬 EG 03 - sub
   - 🇪🇬 EG 04 - sub
+  - 🇪🇬 EG 05 - sub
+  - 🇪🇬 EG 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +86,7 @@ proxy-groups:
   - 🇪🇬 EG 02 - sub
   - 🇪🇬 EG 03 - sub
   - 🇪🇬 EG 04 - sub
+  - 🇪🇬 EG 05 - sub
+  - 🇪🇬 EG 06 - sub
 rules:
 - MATCH,PROXIES

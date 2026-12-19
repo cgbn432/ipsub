@@ -6,37 +6,12 @@ log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - sub
   type: ss
-  server: 212.60.154.9
+  server: 212.60.154.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇹🇲 TM 02 - sub
-  type: ss
-  server: 212.60.154.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇲 TM 03 - sub
-  type: vmess
-  server: 212.60.154.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇹🇲 TM 04 - sub
-  type: ss
-  server: 212.60.154.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇲 TM 05 - sub
   type: vmess
   server: 212.60.154.8
   port: 1270
@@ -47,7 +22,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇲 TM 06 - sub
+- name: 🇹🇲 TM 03 - sub
+  type: ss
+  server: 212.60.154.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇲 TM 04 - sub
+  type: vmess
+  server: 212.60.154.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇲 TM 05 - sub
   type: ss
   server: 212.60.154.9
   port: 19999
@@ -64,7 +57,6 @@ proxy-groups:
   - 🇹🇲 TM 03 - sub
   - 🇹🇲 TM 04 - sub
   - 🇹🇲 TM 05 - sub
-  - 🇹🇲 TM 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,6 +67,5 @@ proxy-groups:
   - 🇹🇲 TM 03 - sub
   - 🇹🇲 TM 04 - sub
   - 🇹🇲 TM 05 - sub
-  - 🇹🇲 TM 06 - sub
 rules:
 - MATCH,PROXIES
