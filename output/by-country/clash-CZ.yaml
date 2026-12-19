@@ -12,16 +12,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 02 - sub
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 91.146.124.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇿 CZ 03 - sub
   type: vmess
   server: 91.146.124.8
@@ -32,7 +28,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 91.146.124.8
+  servername: ''
 - name: 🇨🇿 CZ 04 - sub
   type: ss
   server: 152.233.16.130
@@ -41,17 +37,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇿 CZ 05 - sub
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 06 - sub
   type: ss
   server: 91.146.124.9
   port: 19999
@@ -68,7 +53,6 @@ proxy-groups:
   - 🇨🇿 CZ 03 - sub
   - 🇨🇿 CZ 04 - sub
   - 🇨🇿 CZ 05 - sub
-  - 🇨🇿 CZ 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,6 +63,5 @@ proxy-groups:
   - 🇨🇿 CZ 03 - sub
   - 🇨🇿 CZ 04 - sub
   - 🇨🇿 CZ 05 - sub
-  - 🇨🇿 CZ 06 - sub
 rules:
 - MATCH,PROXIES
