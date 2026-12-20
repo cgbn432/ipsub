@@ -5,13 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇪 PE 01 - sub
+  type: vmess
+  server: 82.47.13.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇪 PE 02 - sub
   type: ss
   server: 79.127.176.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇵🇪 PE 02 - sub
+- name: 🇵🇪 PE 03 - sub
+  type: vmess
+  server: 82.47.13.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇪 PE 04 - sub
   type: ss
   server: 82.47.13.18
   port: 19999
@@ -25,6 +47,8 @@ proxy-groups:
   - AUTO
   - 🇵🇪 PE 01 - sub
   - 🇵🇪 PE 02 - sub
+  - 🇵🇪 PE 03 - sub
+  - 🇵🇪 PE 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -32,5 +56,7 @@ proxy-groups:
   proxies:
   - 🇵🇪 PE 01 - sub
   - 🇵🇪 PE 02 - sub
+  - 🇵🇪 PE 03 - sub
+  - 🇵🇪 PE 04 - sub
 rules:
 - MATCH,PROXIES

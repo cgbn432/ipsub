@@ -14,8 +14,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇱🇻 LV 02 - sub
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 03 - sub
+  type: vmess
+  server: 87.82.206.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇱🇻 LV 04 - sub
   type: vless
   server: 45.38.143.210
   port: 30584
@@ -27,7 +49,7 @@ proxies:
     public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
   servername: m.vk.com
   client-fingerprint: chrome
-- name: 🇱🇻 LV 03 - sub
+- name: 🇱🇻 LV 05 - sub
   type: vmess
   server: 87.82.206.15
   port: 11371
@@ -37,8 +59,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇱🇻 LV 06 - sub
+  type: vmess
+  server: 87.82.206.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: None
-- name: 🇱🇻 LV 04 - sub
+- name: 🇱🇻 LV 07 - sub
   type: ss
   server: 87.82.206.18
   port: 19999
@@ -54,6 +87,9 @@ proxy-groups:
   - 🇱🇻 LV 02 - sub
   - 🇱🇻 LV 03 - sub
   - 🇱🇻 LV 04 - sub
+  - 🇱🇻 LV 05 - sub
+  - 🇱🇻 LV 06 - sub
+  - 🇱🇻 LV 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,5 +99,8 @@ proxy-groups:
   - 🇱🇻 LV 02 - sub
   - 🇱🇻 LV 03 - sub
   - 🇱🇻 LV 04 - sub
+  - 🇱🇻 LV 05 - sub
+  - 🇱🇻 LV 06 - sub
+  - 🇱🇻 LV 07 - sub
 rules:
 - MATCH,PROXIES

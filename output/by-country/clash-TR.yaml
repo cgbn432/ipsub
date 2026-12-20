@@ -5,31 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - sub
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 02 - sub
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - sub
   type: ss
   server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - sub
+- name: 🇹🇷 土耳其 (Turkey) 02 - sub
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -40,6 +22,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - sub
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 04 - sub
+  type: vless
+  server: 5.78.27.142
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rcnlhy.qevdul.ir
 - name: 🇹🇷 土耳其 (Turkey) 05 - sub
   type: vmess
   server: 168.222.66.17
@@ -53,30 +55,19 @@ proxies:
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 06 - sub
   type: ss
-  server: 168.222.66.18
+  server: 168.222.66.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇹🇷 土耳其 (Turkey) 07 - sub
-  type: vmess
-  server: 168.222.66.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 08 - sub
   type: ss
-  server: leviko-tr2190.shopingggg.ir
+  server: 168.222.66.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇷 土耳其 (Turkey) 09 - sub
+- name: 🇹🇷 土耳其 (Turkey) 08 - sub
   type: vmess
   server: 168.222.66.15
   port: 11371
@@ -87,6 +78,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 09 - sub
+  type: ss
+  server: leviko-tr1857.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 10 - sub
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇷 土耳其 (Turkey) 11 - sub
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 12 - sub
+  type: ss
+  server: trtn.fusetea.ir
+  port: 4050
+  cipher: chacha20-ietf-poly1305
+  password: H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -101,6 +124,9 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 07 - sub
   - 🇹🇷 土耳其 (Turkey) 08 - sub
   - 🇹🇷 土耳其 (Turkey) 09 - sub
+  - 🇹🇷 土耳其 (Turkey) 10 - sub
+  - 🇹🇷 土耳其 (Turkey) 11 - sub
+  - 🇹🇷 土耳其 (Turkey) 12 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -115,5 +141,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 07 - sub
   - 🇹🇷 土耳其 (Turkey) 08 - sub
   - 🇹🇷 土耳其 (Turkey) 09 - sub
+  - 🇹🇷 土耳其 (Turkey) 10 - sub
+  - 🇹🇷 土耳其 (Turkey) 11 - sub
+  - 🇹🇷 土耳其 (Turkey) 12 - sub
 rules:
 - MATCH,PROXIES
