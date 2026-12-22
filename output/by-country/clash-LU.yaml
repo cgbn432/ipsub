@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - sub
-  type: vmess
-  server: 158.173.198.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇱🇺 LU 02 - sub
   type: ss
   server: 158.173.198.9
@@ -24,46 +20,6 @@ proxies:
   udp: true
 - name: 🇱🇺 LU 03 - sub
   type: vmess
-  server: 158.173.198.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇺 LU 04 - sub
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇺 LU 05 - sub
-  type: vmess
-  server: 158.173.198.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇱🇺 LU 06 - sub
-  type: vmess
-  server: 158.173.198.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇺 LU 07 - sub
-  type: vmess
   server: 158.173.198.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -73,6 +29,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇺 LU 04 - sub
+  type: vmess
+  server: 158.173.198.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,9 +49,6 @@ proxy-groups:
   - 🇱🇺 LU 02 - sub
   - 🇱🇺 LU 03 - sub
   - 🇱🇺 LU 04 - sub
-  - 🇱🇺 LU 05 - sub
-  - 🇱🇺 LU 06 - sub
-  - 🇱🇺 LU 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -94,8 +58,5 @@ proxy-groups:
   - 🇱🇺 LU 02 - sub
   - 🇱🇺 LU 03 - sub
   - 🇱🇺 LU 04 - sub
-  - 🇱🇺 LU 05 - sub
-  - 🇱🇺 LU 06 - sub
-  - 🇱🇺 LU 07 - sub
 rules:
 - MATCH,PROXIES

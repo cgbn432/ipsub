@@ -21,7 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇨🇴 CO 03 - sub
   type: vmess
   server: 78.105.114.15
@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 78.105.114.15
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
