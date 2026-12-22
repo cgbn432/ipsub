@@ -12,6 +12,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 02 - sub
+  type: ss
+  server: leviko-ee6815.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 03 - sub
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -21,22 +28,58 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇪🇪 EE 04 - sub
+  type: vmess
+  server: 158.173.197.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
-- name: 🇪🇪 EE 03 - sub
+- name: 🇪🇪 EE 05 - sub
   type: ss
   server: 158.173.197.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇪 EE 04 - sub
+- name: 🇪🇪 EE 06 - sub
   type: ss
-  server: leviko-ee6815.shopingggg.ir
+  server: 158.173.197.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇪 EE 05 - sub
+- name: 🇪🇪 EE 07 - sub
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 08 - sub
+  type: ss
+  server: 5.253.176.70
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 09 - sub
+  type: vmess
+  server: 158.173.197.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇪🇪 EE 10 - sub
   type: ss
   server: 158.173.197.18
   port: 19999
@@ -53,6 +96,11 @@ proxy-groups:
   - 🇪🇪 EE 03 - sub
   - 🇪🇪 EE 04 - sub
   - 🇪🇪 EE 05 - sub
+  - 🇪🇪 EE 06 - sub
+  - 🇪🇪 EE 07 - sub
+  - 🇪🇪 EE 08 - sub
+  - 🇪🇪 EE 09 - sub
+  - 🇪🇪 EE 10 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,5 +111,10 @@ proxy-groups:
   - 🇪🇪 EE 03 - sub
   - 🇪🇪 EE 04 - sub
   - 🇪🇪 EE 05 - sub
+  - 🇪🇪 EE 06 - sub
+  - 🇪🇪 EE 07 - sub
+  - 🇪🇪 EE 08 - sub
+  - 🇪🇪 EE 09 - sub
+  - 🇪🇪 EE 10 - sub
 rules:
 - MATCH,PROXIES
