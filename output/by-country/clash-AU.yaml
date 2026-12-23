@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - sub
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 02 - sub
   type: ss
   server: 158.173.18.209
@@ -32,7 +28,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 04 - sub
   type: ss
   server: 158.173.18.209
@@ -42,7 +38,7 @@ proxies:
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 05 - sub
   type: vmess
-  server: 158.173.18.8
+  server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -53,7 +49,7 @@ proxies:
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 06 - sub
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -63,15 +59,22 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 07 - sub
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 104.18.155.229
+  port: 443
+  uuid: 42026ed0-7d74-4585-8e46-0fe6aa4d665a
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: www.genflix.co.id.r3xxe.eu.cc
+  network: ws
+  ws-opts:
+    path: /au-do
+    headers:
+      Host: www.genflix.co.id.r3xxe.eu.cc
 - name: 🇦🇺 澳大利亚 (Australia) 08 - sub
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -79,17 +82,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 09 - sub
   type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  server: 13.211.199.210
+  port: 18173
+  cipher: chacha20-ietf-poly1305
+  password: roRRseM8LN8EA9c6z2yWji
   udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 10 - sub
   type: vmess
-  server: 158.173.18.208
+  server: 158.173.18.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -108,10 +111,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇦🇺 澳大利亚 (Australia) 12 - sub
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 13 - sub
   type: vmess
-  server: 158.173.18.8
+  server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -137,6 +147,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 10 - sub
   - 🇦🇺 澳大利亚 (Australia) 11 - sub
   - 🇦🇺 澳大利亚 (Australia) 12 - sub
+  - 🇦🇺 澳大利亚 (Australia) 13 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -154,5 +165,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 10 - sub
   - 🇦🇺 澳大利亚 (Australia) 11 - sub
   - 🇦🇺 澳大利亚 (Australia) 12 - sub
+  - 🇦🇺 澳大利亚 (Australia) 13 - sub
 rules:
 - MATCH,PROXIES

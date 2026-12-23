@@ -6,20 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - sub",
-        "🇻🇳 VN 02 (家宽) - sub",
-        "🇱🇺 LU 03 (家宽) - sub",
-        "🇺🇸 美国 (United States) 04 (家宽) - sub"
+        "🇺🇸 美国 (United States) 01 (家宽) - sub",
+        "🇱🇺 LU 02 (家宽) - sub",
+        "🇻🇳 VN 03 (家宽) - sub",
+        "🇻🇳 VN 04 (家宽) - sub",
+        "🇻🇳 VN 05 (家宽) - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - sub",
-        "🇻🇳 VN 02 (家宽) - sub",
-        "🇱🇺 LU 03 (家宽) - sub",
-        "🇺🇸 美国 (United States) 04 (家宽) - sub"
+        "🇺🇸 美国 (United States) 01 (家宽) - sub",
+        "🇱🇺 LU 02 (家宽) - sub",
+        "🇻🇳 VN 03 (家宽) - sub",
+        "🇻🇳 VN 04 (家宽) - sub",
+        "🇻🇳 VN 05 (家宽) - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },
