@@ -7,7 +7,11 @@
       "outbounds": [
         "auto",
         "🇷🇸 RS 01 - sub",
-        "🇷🇸 RS 02 - sub"
+        "🇷🇸 RS 02 - sub",
+        "🇷🇸 RS 03 - sub",
+        "🇷🇸 RS 04 - sub",
+        "🇷🇸 RS 05 - sub",
+        "🇷🇸 RS 06 - sub"
       ]
     },
     {
@@ -15,7 +19,11 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇸 RS 01 - sub",
-        "🇷🇸 RS 02 - sub"
+        "🇷🇸 RS 02 - sub",
+        "🇷🇸 RS 03 - sub",
+        "🇷🇸 RS 04 - sub",
+        "🇷🇸 RS 05 - sub",
+        "🇷🇸 RS 06 - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },

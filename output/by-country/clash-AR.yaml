@@ -6,32 +6,50 @@ log-level: info
 proxies:
 - name: 🇦🇷 AR 01 - sub
   type: ss
-  server: 89.40.166.9
+  server: 89.40.166.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 02 - sub
   type: ss
-  server: 149.22.83.129
+  server: 89.40.166.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 03 - sub
   type: ss
-  server: 89.40.166.18
+  server: 149.22.83.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇷 AR 04 - sub
   type: ss
+  server: 89.40.166.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇷 AR 05 - sub
+  type: ss
   server: 149.22.83.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇷 AR 06 - sub
+  type: vmess
+  server: 89.40.166.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +59,8 @@ proxy-groups:
   - 🇦🇷 AR 02 - sub
   - 🇦🇷 AR 03 - sub
   - 🇦🇷 AR 04 - sub
+  - 🇦🇷 AR 05 - sub
+  - 🇦🇷 AR 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -50,5 +70,7 @@ proxy-groups:
   - 🇦🇷 AR 02 - sub
   - 🇦🇷 AR 03 - sub
   - 🇦🇷 AR 04 - sub
+  - 🇦🇷 AR 05 - sub
+  - 🇦🇷 AR 06 - sub
 rules:
 - MATCH,PROXIES

@@ -5,22 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - sub
-  type: ss
-  server: 178.94.237.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.94.237.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.94.237.8
 - name: 🇺🇦 UA 02 - sub
   type: ss
-  server: 178.93.231.18
+  server: 178.94.237.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 03 - sub
   type: ss
-  server: 178.94.237.9
+  server: 178.94.237.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -33,17 +37,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇦 UA 05 - sub
-  type: vmess
-  server: 178.94.237.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 178.93.231.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇺🇦 UA 06 - sub
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 07 - sub
   type: ss
   server: 194.38.23.137
   port: 51348
@@ -61,6 +68,7 @@ proxy-groups:
   - 🇺🇦 UA 04 - sub
   - 🇺🇦 UA 05 - sub
   - 🇺🇦 UA 06 - sub
+  - 🇺🇦 UA 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -72,5 +80,6 @@ proxy-groups:
   - 🇺🇦 UA 04 - sub
   - 🇺🇦 UA 05 - sub
   - 🇺🇦 UA 06 - sub
+  - 🇺🇦 UA 07 - sub
 rules:
 - MATCH,PROXIES

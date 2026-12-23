@@ -6,26 +6,12 @@ log-level: info
 proxies:
 - name: 🇭🇷 HR 01 - sub
   type: ss
-  server: 82.47.142.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR 02 - sub
-  type: ss
   server: 79.127.144.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇭🇷 HR 03 - sub
-  type: ss
-  server: 82.47.142.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇭🇷 HR 04 - sub
+- name: 🇭🇷 HR 02 - sub
   type: vmess
   server: 82.47.142.8
   port: 1270
@@ -35,14 +21,72 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇭🇷 HR 05 - sub
+  servername: 82.47.142.8
+- name: 🇭🇷 HR 03 - sub
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.17
+- name: 🇭🇷 HR 04 - sub
   type: ss
   server: 82.47.142.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇭🇷 HR 05 - sub
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
+- name: 🇭🇷 HR 06 - sub
+  type: vmess
+  server: 82.47.142.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.17
+- name: 🇭🇷 HR 07 - sub
+  type: ss
+  server: 82.47.142.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 08 - sub
+  type: ss
+  server: 82.47.142.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇭🇷 HR 09 - sub
+  type: vmess
+  server: 82.47.142.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.47.142.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +97,10 @@ proxy-groups:
   - 🇭🇷 HR 03 - sub
   - 🇭🇷 HR 04 - sub
   - 🇭🇷 HR 05 - sub
+  - 🇭🇷 HR 06 - sub
+  - 🇭🇷 HR 07 - sub
+  - 🇭🇷 HR 08 - sub
+  - 🇭🇷 HR 09 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -63,5 +111,9 @@ proxy-groups:
   - 🇭🇷 HR 03 - sub
   - 🇭🇷 HR 04 - sub
   - 🇭🇷 HR 05 - sub
+  - 🇭🇷 HR 06 - sub
+  - 🇭🇷 HR 07 - sub
+  - 🇭🇷 HR 08 - sub
+  - 🇭🇷 HR 09 - sub
 rules:
 - MATCH,PROXIES
