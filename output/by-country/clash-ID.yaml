@@ -25,30 +25,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 03 - sub
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 04 - sub
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇮🇩 ID 03 - sub
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.229.48.8
-- name: 🇮🇩 ID 05 - sub
+- name: 🇮🇩 ID 04 - sub
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -59,6 +44,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇩 ID 05 - sub
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 06 - sub
   type: vmess
   server: 87.229.48.8
@@ -69,15 +65,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇮🇩 ID 07 - sub
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇩 ID 08 - sub
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -88,6 +77,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇩 ID 08 - sub
+  type: vless
+  server: www.fiverr.com
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - name: 🇮🇩 ID 09 - sub
   type: vmess
   server: 87.229.48.6
@@ -120,7 +123,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
