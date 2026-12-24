@@ -5,12 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - sub
-  type: ss
-  server: 151.241.19.29
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 84.235.244.108
+  port: 22573
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
 - name: 🇦🇪 阿联酋 (UAE) 02 - sub
   type: ss
   server: 151.241.19.36
@@ -20,18 +26,45 @@ proxies:
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 03 - sub
   type: ss
-  server: 151.241.19.29
+  server: 151.241.19.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇪 阿联酋 (UAE) 04 - sub
   type: ss
-  server: 151.241.19.36
+  server: 151.241.19.29
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇪 阿联酋 (UAE) 05 - sub
+  type: ss
+  server: Main.sorixety.zqpm.ir
+  port: 5004
+  cipher: chacha20-ietf-poly1305
+  password: ce6aYKgOE-ZHNYYf-_fTLXTT9nMSb-rh
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 06 - sub
+  type: ss
+  server: 151.241.19.29
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇪 阿联酋 (UAE) 07 - sub
+  type: vless
+  server: 95.174.68.188
+  port: 14430
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +74,9 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - sub
   - 🇦🇪 阿联酋 (UAE) 03 - sub
   - 🇦🇪 阿联酋 (UAE) 04 - sub
+  - 🇦🇪 阿联酋 (UAE) 05 - sub
+  - 🇦🇪 阿联酋 (UAE) 06 - sub
+  - 🇦🇪 阿联酋 (UAE) 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -50,5 +86,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - sub
   - 🇦🇪 阿联酋 (UAE) 03 - sub
   - 🇦🇪 阿联酋 (UAE) 04 - sub
+  - 🇦🇪 阿联酋 (UAE) 05 - sub
+  - 🇦🇪 阿联酋 (UAE) 06 - sub
+  - 🇦🇪 阿联酋 (UAE) 07 - sub
 rules:
 - MATCH,PROXIES

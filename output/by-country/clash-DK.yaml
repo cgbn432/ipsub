@@ -6,6 +6,35 @@ log-level: info
 proxies:
 - name: 🇩🇰 DK 01 - sub
   type: vmess
+  server: 31.77.118.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 31.77.118.17
+- name: 🇩🇰 DK 02 - sub
+  type: vmess
+  server: 149.88.109.2
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇰 DK 03 - sub
+  type: ss
+  server: Main.sorixety.zqpm.ir
+  port: 5000
+  cipher: chacha20-ietf-poly1305
+  password: ce6aYKgOE-ZHNYYf-_fTLXTT9nMSb-rh
+  udp: true
+- name: 🇩🇰 DK 04 - sub
+  type: vmess
   server: 31.77.118.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -21,11 +50,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇩🇰 DK 01 - sub
+  - 🇩🇰 DK 02 - sub
+  - 🇩🇰 DK 03 - sub
+  - 🇩🇰 DK 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇩🇰 DK 01 - sub
+  - 🇩🇰 DK 02 - sub
+  - 🇩🇰 DK 03 - sub
+  - 🇩🇰 DK 04 - sub
 rules:
 - MATCH,PROXIES

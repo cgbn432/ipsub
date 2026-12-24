@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇩 ID 01 - sub
   type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 02 - sub
-  type: vmess
   server: 87.229.48.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -26,18 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 03 - sub
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇩 ID 04 - sub
+- name: 🇮🇩 ID 02 - sub
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -48,14 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇩 ID 05 - sub
-  type: ss
-  server: 87.229.48.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇩 ID 06 - sub
+- name: 🇮🇩 ID 03 - sub
   type: vmess
   server: 87.229.48.8
   port: 1270
@@ -66,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇩 ID 07 - sub
+- name: 🇮🇩 ID 04 - sub
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -76,7 +47,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇮🇩 ID 05 - sub
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇮🇩 ID 06 - sub
+  type: ss
+  server: 87.229.48.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇩 ID 07 - sub
+  type: vmess
+  server: 87.229.48.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 08 - sub
   type: vmess
   server: 87.229.48.6
@@ -98,11 +98,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇮🇩 ID 10 - sub
   type: vmess
-  server: 87.229.48.6
-  port: 11371
+  server: 87.229.48.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -131,19 +131,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇮🇩 ID 13 - sub
-  type: vmess
-  server: 87.229.48.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇩 ID 14 - sub
   type: vmess
   server: 87.229.48.6
   port: 11371
@@ -153,7 +142,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -172,7 +161,6 @@ proxy-groups:
   - 🇮🇩 ID 11 - sub
   - 🇮🇩 ID 12 - sub
   - 🇮🇩 ID 13 - sub
-  - 🇮🇩 ID 14 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -191,6 +179,5 @@ proxy-groups:
   - 🇮🇩 ID 11 - sub
   - 🇮🇩 ID 12 - sub
   - 🇮🇩 ID 13 - sub
-  - 🇮🇩 ID 14 - sub
 rules:
 - MATCH,PROXIES

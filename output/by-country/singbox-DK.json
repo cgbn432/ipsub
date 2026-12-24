@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇰 DK 01 - sub"
+        "🇩🇰 DK 01 - sub",
+        "🇩🇰 DK 02 - sub",
+        "🇩🇰 DK 03 - sub",
+        "🇩🇰 DK 04 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇰 DK 01 - sub"
+        "🇩🇰 DK 01 - sub",
+        "🇩🇰 DK 02 - sub",
+        "🇩🇰 DK 03 - sub",
+        "🇩🇰 DK 04 - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },

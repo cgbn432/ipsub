@@ -12,12 +12,19 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 02 - sub
-  type: ss
-  server: 103.14.27.77
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  server: 43.174.195.1
+  port: 443
+  uuid: 24916ad0-847d-4522-9e17-f4347dee57fd
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kv.074167.xyz
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: kv.074167.xyz
 - name: 🇧🇷 BR 03 - sub
   type: ss
   server: 103.14.27.239
@@ -27,14 +34,14 @@ proxies:
   udp: true
 - name: 🇧🇷 BR 04 - sub
   type: ss
-  server: 103.14.27.77
+  server: 103.14.27.185
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 05 - sub
   type: ss
-  server: 103.14.27.185
+  server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -42,6 +49,13 @@ proxies:
 - name: 🇧🇷 BR 06 - sub
   type: ss
   server: 103.14.27.185
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 07 - sub
+  type: ss
+  server: 103.14.27.77
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -57,6 +71,7 @@ proxy-groups:
   - 🇧🇷 BR 04 - sub
   - 🇧🇷 BR 05 - sub
   - 🇧🇷 BR 06 - sub
+  - 🇧🇷 BR 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -68,5 +83,6 @@ proxy-groups:
   - 🇧🇷 BR 04 - sub
   - 🇧🇷 BR 05 - sub
   - 🇧🇷 BR 06 - sub
+  - 🇧🇷 BR 07 - sub
 rules:
 - MATCH,PROXIES
