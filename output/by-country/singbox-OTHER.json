@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - sub"
+        "🌐 其他地区 (Other) 01 - sub",
+        "🌐 其他地区 (Other) 02 - sub",
+        "🌐 其他地区 (Other) 03 - sub",
+        "🌐 其他地区 (Other) 04 - sub",
+        "🌐 其他地区 (Other) 05 - sub",
+        "🌐 其他地区 (Other) 06 - sub"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - sub"
+        "🌐 其他地区 (Other) 01 - sub",
+        "🌐 其他地区 (Other) 02 - sub",
+        "🌐 其他地区 (Other) 03 - sub",
+        "🌐 其他地区 (Other) 04 - sub",
+        "🌐 其他地区 (Other) 05 - sub",
+        "🌐 其他地区 (Other) 06 - sub"
       ],
       "url": "https://www.google.com/generate_204"
     },

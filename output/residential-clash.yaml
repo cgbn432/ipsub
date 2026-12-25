@@ -4,14 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇺 LU 01 (家宽) - sub
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
+  type: ss
+  server: 115.161.136.145
+  port: 10099
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  udp: true
+- name: 🇻🇳 VN 02 (家宽) - sub
+  type: ss
+  server: 171.244.3.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇺 LU 03 (家宽) - sub
   type: ss
   server: 92.223.88.176
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 02 (家宽) - sub
+- name: 🇺🇸 美国 (United States) 04 (家宽) - sub
   type: vless
   server: 2.27.243.120
   port: 443
@@ -20,14 +34,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇻🇳 VN 03 (家宽) - sub
-  type: ss
-  server: 171.244.3.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 04 (家宽) - sub
+- name: 🇻🇳 VN 05 (家宽) - sub
   type: ss
   server: 171.244.3.121
   port: 19999
@@ -39,18 +46,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇺 LU 01 (家宽) - sub
-  - 🇺🇸 美国 (United States) 02 (家宽) - sub
-  - 🇻🇳 VN 03 (家宽) - sub
-  - 🇻🇳 VN 04 (家宽) - sub
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
+  - 🇻🇳 VN 02 (家宽) - sub
+  - 🇱🇺 LU 03 (家宽) - sub
+  - 🇺🇸 美国 (United States) 04 (家宽) - sub
+  - 🇻🇳 VN 05 (家宽) - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇺 LU 01 (家宽) - sub
-  - 🇺🇸 美国 (United States) 02 (家宽) - sub
-  - 🇻🇳 VN 03 (家宽) - sub
-  - 🇻🇳 VN 04 (家宽) - sub
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - sub
+  - 🇻🇳 VN 02 (家宽) - sub
+  - 🇱🇺 LU 03 (家宽) - sub
+  - 🇺🇸 美国 (United States) 04 (家宽) - sub
+  - 🇻🇳 VN 05 (家宽) - sub
 rules:
 - MATCH,PROXIES
