@@ -5,55 +5,270 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - sub
-  type: ss
-  server: 151.245.115.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.26
 - name: 🇧🇷 BR 02 - sub
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇷 BR 03 - sub
   type: ss
-  server: 103.14.27.239
+  server: 151.244.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 04 - sub
-  type: ss
-  server: 103.14.27.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
 - name: 🇧🇷 BR 05 - sub
   type: ss
-  server: 103.14.27.185
+  server: 151.244.213.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 06 - sub
   type: ss
-  server: 103.14.27.77
+  server: 151.245.115.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 07 - sub
   type: ss
-  server: 103.14.27.77
+  server: 151.244.213.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇧🇷 BR 08 - sub
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 09 - sub
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 10 - sub
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 11 - sub
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 12 - sub
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 13 - sub
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 14 - sub
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - sub
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 16 - sub
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 17 - sub
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 18 - sub
+  type: vmess
+  server: 151.244.213.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.33
+- name: 🇧🇷 BR 19 - sub
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 20 - sub
+  type: vmess
+  server: 151.244.213.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.60
+- name: 🇧🇷 BR 21 - sub
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 22 - sub
+  type: vmess
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 23 - sub
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 24 - sub
+  type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.26
+- name: 🇧🇷 BR 25 - sub
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 26 - sub
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 27 - sub
+  type: ss
+  server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 28 - sub
+  type: ss
+  server: 103.14.27.185
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 29 - sub
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -64,6 +279,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇷 BR 30 - sub
+  type: ss
+  server: 103.14.27.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 31 - sub
+  type: ss
+  server: 103.14.27.239
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +306,29 @@ proxy-groups:
   - 🇧🇷 BR 06 - sub
   - 🇧🇷 BR 07 - sub
   - 🇧🇷 BR 08 - sub
+  - 🇧🇷 BR 09 - sub
+  - 🇧🇷 BR 10 - sub
+  - 🇧🇷 BR 11 - sub
+  - 🇧🇷 BR 12 - sub
+  - 🇧🇷 BR 13 - sub
+  - 🇧🇷 BR 14 - sub
+  - 🇧🇷 BR 15 - sub
+  - 🇧🇷 BR 16 - sub
+  - 🇧🇷 BR 17 - sub
+  - 🇧🇷 BR 18 - sub
+  - 🇧🇷 BR 19 - sub
+  - 🇧🇷 BR 20 - sub
+  - 🇧🇷 BR 21 - sub
+  - 🇧🇷 BR 22 - sub
+  - 🇧🇷 BR 23 - sub
+  - 🇧🇷 BR 24 - sub
+  - 🇧🇷 BR 25 - sub
+  - 🇧🇷 BR 26 - sub
+  - 🇧🇷 BR 27 - sub
+  - 🇧🇷 BR 28 - sub
+  - 🇧🇷 BR 29 - sub
+  - 🇧🇷 BR 30 - sub
+  - 🇧🇷 BR 31 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -90,5 +342,28 @@ proxy-groups:
   - 🇧🇷 BR 06 - sub
   - 🇧🇷 BR 07 - sub
   - 🇧🇷 BR 08 - sub
+  - 🇧🇷 BR 09 - sub
+  - 🇧🇷 BR 10 - sub
+  - 🇧🇷 BR 11 - sub
+  - 🇧🇷 BR 12 - sub
+  - 🇧🇷 BR 13 - sub
+  - 🇧🇷 BR 14 - sub
+  - 🇧🇷 BR 15 - sub
+  - 🇧🇷 BR 16 - sub
+  - 🇧🇷 BR 17 - sub
+  - 🇧🇷 BR 18 - sub
+  - 🇧🇷 BR 19 - sub
+  - 🇧🇷 BR 20 - sub
+  - 🇧🇷 BR 21 - sub
+  - 🇧🇷 BR 22 - sub
+  - 🇧🇷 BR 23 - sub
+  - 🇧🇷 BR 24 - sub
+  - 🇧🇷 BR 25 - sub
+  - 🇧🇷 BR 26 - sub
+  - 🇧🇷 BR 27 - sub
+  - 🇧🇷 BR 28 - sub
+  - 🇧🇷 BR 29 - sub
+  - 🇧🇷 BR 30 - sub
+  - 🇧🇷 BR 31 - sub
 rules:
 - MATCH,PROXIES

@@ -6,35 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - sub
   type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 02 - sub
-  type: vless
-  server: 172.66.40.229
-  port: 2096
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 03 - sub
-  type: vless
-  server: www.fiverr.com
+  server: cloudflare-ip.mofashi.ltd
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -46,23 +18,9 @@ proxies:
     path: /
     headers:
       Host: xx.jimobenpao.com
-- name: 🌐 其他地区 (Other) 04 - sub
-  type: vless
-  server: 172.66.40.229
-  port: 2096
-  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
-- name: 🌐 其他地区 (Other) 05 - sub
+- name: 🌐 其他地区 (Other) 02 - sub
   type: vmess
-  server: 104.17.0.1
+  server: 188.114.99.137
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -72,23 +30,23 @@ proxies:
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 06 - sub
+- name: 🌐 其他地区 (Other) 03 - sub
   type: vless
-  server: xx.jimobenpao.com
+  server: 104.16.231.132
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: xx.jimobenpao.com
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -97,9 +55,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - sub
   - 🌐 其他地区 (Other) 02 - sub
   - 🌐 其他地区 (Other) 03 - sub
-  - 🌐 其他地区 (Other) 04 - sub
-  - 🌐 其他地区 (Other) 05 - sub
-  - 🌐 其他地区 (Other) 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -108,8 +63,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - sub
   - 🌐 其他地区 (Other) 02 - sub
   - 🌐 其他地区 (Other) 03 - sub
-  - 🌐 其他地区 (Other) 04 - sub
-  - 🌐 其他地区 (Other) 05 - sub
-  - 🌐 其他地区 (Other) 06 - sub
 rules:
 - MATCH,PROXIES
