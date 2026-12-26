@@ -31,8 +31,8 @@ proxies:
   udp: true
 - name: 🇰🇭 KH 04 - sub
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -51,6 +51,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇭 KH 06 - sub
+  type: vmess
+  server: 164.37.216.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 07 - sub
+  type: vmess
+  server: 164.37.216.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 08 - sub
+  type: vmess
+  server: 164.37.216.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +94,9 @@ proxy-groups:
   - 🇰🇭 KH 03 - sub
   - 🇰🇭 KH 04 - sub
   - 🇰🇭 KH 05 - sub
+  - 🇰🇭 KH 06 - sub
+  - 🇰🇭 KH 07 - sub
+  - 🇰🇭 KH 08 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +107,8 @@ proxy-groups:
   - 🇰🇭 KH 03 - sub
   - 🇰🇭 KH 04 - sub
   - 🇰🇭 KH 05 - sub
+  - 🇰🇭 KH 06 - sub
+  - 🇰🇭 KH 07 - sub
+  - 🇰🇭 KH 08 - sub
 rules:
 - MATCH,PROXIES
