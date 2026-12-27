@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - sub
-  type: ss
-  server: 158.173.198.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇺 LU 02 - sub
   type: vmess
   server: 158.173.198.6
   port: 11371
@@ -22,9 +15,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.173.198.6
-- name: 🇱🇺 LU 03 - sub
+- name: 🇱🇺 LU 02 - sub
   type: ss
   server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇺 LU 03 - sub
+  type: ss
+  server: 158.173.198.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -41,6 +41,13 @@ proxies:
   skip-cert-verify: true
   servername: 158.173.198.6
 - name: 🇱🇺 LU 05 - sub
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇺 LU 06 - sub
   type: vmess
   server: 158.173.198.8
   port: 1270
@@ -51,7 +58,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇺 LU 06 - sub
+- name: 🇱🇺 LU 07 - sub
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -73,6 +80,7 @@ proxy-groups:
   - 🇱🇺 LU 04 - sub
   - 🇱🇺 LU 05 - sub
   - 🇱🇺 LU 06 - sub
+  - 🇱🇺 LU 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -84,5 +92,6 @@ proxy-groups:
   - 🇱🇺 LU 04 - sub
   - 🇱🇺 LU 05 - sub
   - 🇱🇺 LU 06 - sub
+  - 🇱🇺 LU 07 - sub
 rules:
 - MATCH,PROXIES
