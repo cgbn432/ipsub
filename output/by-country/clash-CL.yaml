@@ -19,6 +19,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇱 CL 03 - sub
+  type: ss
+  server: 207.210.103.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇱 CL 04 - sub
   type: vmess
   server: 207.210.103.6
   port: 11371
@@ -37,6 +44,7 @@ proxy-groups:
   - 🇨🇱 CL 01 - sub
   - 🇨🇱 CL 02 - sub
   - 🇨🇱 CL 03 - sub
+  - 🇨🇱 CL 04 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +53,6 @@ proxy-groups:
   - 🇨🇱 CL 01 - sub
   - 🇨🇱 CL 02 - sub
   - 🇨🇱 CL 03 - sub
+  - 🇨🇱 CL 04 - sub
 rules:
 - MATCH,PROXIES
