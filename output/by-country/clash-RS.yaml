@@ -24,15 +24,15 @@ proxies:
   udp: true
 - name: 🇷🇸 RS 03 - sub
   type: vmess
-  server: 87.86.210.8
-  port: 1270
+  server: 87.86.210.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.86.210.8
+  servername: ''
 - name: 🇷🇸 RS 04 - sub
   type: vmess
   server: 87.86.210.15
@@ -55,17 +55,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇸 RS 06 - sub
-  type: vmess
-  server: 87.86.210.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -76,7 +65,6 @@ proxy-groups:
   - 🇷🇸 RS 03 - sub
   - 🇷🇸 RS 04 - sub
   - 🇷🇸 RS 05 - sub
-  - 🇷🇸 RS 06 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,6 +75,5 @@ proxy-groups:
   - 🇷🇸 RS 03 - sub
   - 🇷🇸 RS 04 - sub
   - 🇷🇸 RS 05 - sub
-  - 🇷🇸 RS 06 - sub
 rules:
 - MATCH,PROXIES
