@@ -1,0 +1,74 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇷 IR 01 - sub
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 02 - sub
+  type: ss
+  server: Main.sorixety.zqpm.ir
+  port: 30399
+  cipher: chacha20-ietf-poly1305
+  password: a5_uplUB8dLje9yVAtbvupEywJapL_nJ
+  udp: true
+- name: 🇮🇷 IR 03 - sub
+  type: ss
+  server: Main.sorixety.zqpm.ir
+  port: 57719
+  cipher: chacha20-ietf-poly1305
+  password: a5_uplUB8dLje9yVAtbvupEywJapL_nJ
+  udp: true
+- name: 🇮🇷 IR 04 - sub
+  type: ss
+  server: Main.sorixety.zqpm.ir
+  port: 5003
+  cipher: chacha20-ietf-poly1305
+  password: a5_uplUB8dLje9yVAtbvupEywJapL_nJ
+  udp: true
+- name: 🇮🇷 IR 05 - sub
+  type: ss
+  server: Main.sorixety.zqpm.ir
+  port: 49787
+  cipher: chacha20-ietf-poly1305
+  password: a5_uplUB8dLje9yVAtbvupEywJapL_nJ
+  udp: true
+- name: 🇮🇷 IR 06 - sub
+  type: ss
+  server: 195.24.236.54
+  port: 49787
+  cipher: chacha20-ietf-poly1305
+  password: a5_uplUB8dLje9yVAtbvupEywJapL_nJ
+  udp: true
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇷 IR 01 - sub
+  - 🇮🇷 IR 02 - sub
+  - 🇮🇷 IR 03 - sub
+  - 🇮🇷 IR 04 - sub
+  - 🇮🇷 IR 05 - sub
+  - 🇮🇷 IR 06 - sub
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇷 IR 01 - sub
+  - 🇮🇷 IR 02 - sub
+  - 🇮🇷 IR 03 - sub
+  - 🇮🇷 IR 04 - sub
+  - 🇮🇷 IR 05 - sub
+  - 🇮🇷 IR 06 - sub
+rules:
+- MATCH,PROXIES
