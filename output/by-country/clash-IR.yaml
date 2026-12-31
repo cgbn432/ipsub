@@ -13,17 +13,61 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 02 - sub
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 03 - sub
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 04 - sub
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
+- name: 🇮🇷 IR 05 - sub
+  type: vless
+  server: 5.61.28.51
+  port: 443
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v5p.sabermusic.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇷 IR 01 - sub
+  - 🇮🇷 IR 02 - sub
+  - 🇮🇷 IR 03 - sub
+  - 🇮🇷 IR 04 - sub
+  - 🇮🇷 IR 05 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇷 IR 01 - sub
+  - 🇮🇷 IR 02 - sub
+  - 🇮🇷 IR 03 - sub
+  - 🇮🇷 IR 04 - sub
+  - 🇮🇷 IR 05 - sub
 rules:
 - MATCH,PROXIES
