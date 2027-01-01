@@ -16,20 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇪🇪 EE 02 - sub
-  type: ss
-  server: 158.173.197.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 03 - sub
-  type: ss
-  server: 158.173.197.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 04 - sub
   type: vmess
   server: 158.173.197.8
   port: 1270
@@ -40,20 +26,48 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇪 EE 05 - sub
-  type: ss
-  server: 158.173.197.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 06 - sub
+- name: 🇪🇪 EE 03 - sub
   type: ss
   server: 77.247.111.25
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇪🇪 EE 04 - sub
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 05 - sub
+  type: ss
+  server: 158.173.197.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 06 - sub
+  type: ss
+  server: 158.173.197.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇪 EE 07 - sub
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +79,7 @@ proxy-groups:
   - 🇪🇪 EE 04 - sub
   - 🇪🇪 EE 05 - sub
   - 🇪🇪 EE 06 - sub
+  - 🇪🇪 EE 07 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,5 +91,6 @@ proxy-groups:
   - 🇪🇪 EE 04 - sub
   - 🇪🇪 EE 05 - sub
   - 🇪🇪 EE 06 - sub
+  - 🇪🇪 EE 07 - sub
 rules:
 - MATCH,PROXIES

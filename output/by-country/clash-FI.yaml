@@ -6,26 +6,12 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - sub
   type: ss
-  server: fnq1.sublinkplas.ir
-  port: 53731
-  cipher: chacha20-ietf-poly1305
-  password: Lm3JPNs3QEjPnWqC2UIQLfE5pxDKkeLj
-  udp: true
-- name: 🇫🇮 FI 02 - sub
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇮 FI 03 - sub
-  type: ss
   server: 107.149.35.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇮 FI 04 - sub
+- name: 🇫🇮 FI 02 - sub
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -36,12 +22,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 05 - sub
+- name: 🇫🇮 FI 03 - sub
   type: ss
-  server: fnq1.sublinkplas.ir
-  port: 53731
-  cipher: chacha20-ietf-poly1305
-  password: XxtYLJ0_5M6EtcsrSHP37lGYhyrIPh9L
+  server: 107.149.35.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -51,8 +37,6 @@ proxy-groups:
   - 🇫🇮 FI 01 - sub
   - 🇫🇮 FI 02 - sub
   - 🇫🇮 FI 03 - sub
-  - 🇫🇮 FI 04 - sub
-  - 🇫🇮 FI 05 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,7 +45,5 @@ proxy-groups:
   - 🇫🇮 FI 01 - sub
   - 🇫🇮 FI 02 - sub
   - 🇫🇮 FI 03 - sub
-  - 🇫🇮 FI 04 - sub
-  - 🇫🇮 FI 05 - sub
 rules:
 - MATCH,PROXIES
