@@ -5,107 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - sub
-  type: vmess
-  server: 151.247.88.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.51
 - name: 🇸🇪 SE 02 - sub
-  type: vmess
-  server: 151.247.88.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 03 - sub
-  type: vmess
-  server: 151.247.88.80
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 04 - sub
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 05 - sub
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 06 - sub
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 07 - sub
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 08 - sub
-  type: ss
-  server: 151.247.88.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 09 - sub
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 10 - sub
-  type: ss
-  server: 138.199.55.248
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 11 - sub
-  type: ss
-  server: 151.247.88.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 12 - sub
   type: vless
   server: 13.63.224.148
   port: 443
@@ -119,60 +25,14 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: 13.63.224.148
-- name: 🇸🇪 SE 13 - sub
+- name: 🇸🇪 SE 03 - sub
   type: ss
-  server: 151.247.88.9
+  server: 151.247.88.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 14 - sub
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 15 - sub
-  type: vmess
-  server: 45.159.13.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 16 - sub
-  type: ss
-  server: 62.93.166.163
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 17 - sub
-  type: ss
-  server: 151.247.88.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 18 - sub
-  type: vless
-  server: 13.61.204.146
-  port: 443
-  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws92-a1f3.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
-    headers:
-      Host: aws92-a1f3.ir-learn.com
-- name: 🇸🇪 SE 19 - sub
+- name: 🇸🇪 SE 04 - sub
   type: vless
   server: leviko-se0632.shopingggg.ir
   port: 443
@@ -186,97 +46,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
     headers:
       Host: leviko-se0632.shopingggg.ir
-- name: 🇸🇪 SE 20 - sub
-  type: vless
-  server: 13.63.224.148
-  port: 443
-  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws20-a6b4.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
-    headers:
-      Host: 13.63.224.148
-- name: 🇸🇪 SE 21 - sub
-  type: ss
-  server: 62.93.166.143
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 22 - sub
-  type: vmess
-  server: 62.93.166.174
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 23 - sub
-  type: vmess
-  server: 151.247.88.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 24 - sub
-  type: vmess
-  server: 45.159.13.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 25 - sub
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 26 - sub
-  type: vmess
-  server: 151.247.88.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.87
-- name: 🇸🇪 SE 27 - sub
-  type: vmess
-  server: 62.93.166.148
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 28 - sub
-  type: ss
-  server: 151.247.88.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 29 - sub
+- name: 🇸🇪 SE 05 - sub
   type: vless
   server: 13.61.204.146
   port: 443
@@ -290,47 +60,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
     headers:
       Host: 13.61.204.146
-- name: 🇸🇪 SE 30 - sub
-  type: vmess
-  server: 151.247.88.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 31 - sub
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 32 - sub
-  type: vmess
-  server: 62.93.166.169
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 33 - sub
-  type: vmess
-  server: 151.247.88.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 34 - sub
+- name: 🇸🇪 SE 06 - sub
   type: vless
   server: aws20-a6b4.ir-learn.com
   port: 443
@@ -344,52 +74,16 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: aws20-a6b4.ir-learn.com
-- name: 🇸🇪 SE 35 - sub
-  type: vmess
-  server: 151.247.88.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 36 - sub
-  type: vmess
-  server: 62.93.166.180
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 37 - sub
+- name: 🇸🇪 SE 07 - sub
   type: ss
   server: 45.159.13.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇪 SE 38 - sub
-  type: ss
-  server: 151.247.88.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 39 - sub
-  type: ss
-  server: 151.247.88.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 40 - sub
+- name: 🇸🇪 SE 08 - sub
   type: vmess
-  server: 45.159.13.8
+  server: 151.247.88.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -397,19 +91,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 41 - sub
-  type: vmess
-  server: 151.247.88.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: None
-- name: 🇸🇪 SE 42 - sub
+- name: 🇸🇪 SE 09 - sub
+  type: ss
+  server: 151.247.88.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 10 - sub
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 11 - sub
   type: vless
   server: 13.63.224.148
   port: 443
@@ -423,27 +120,300 @@ proxies:
     path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
     headers:
       Host: 13.63.224.148
-- name: 🇸🇪 SE 43 - sub
-  type: ss
-  server: 151.247.88.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 SE 12 - sub
+  type: vmess
+  server: 151.247.88.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇸🇪 SE 44 - sub
-  type: ss
-  server: 151.247.88.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 13 - sub
+  type: vless
+  server: leviko-se0632.shopingggg.ir
+  port: 443
+  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
   udp: true
-- name: 🇸🇪 SE 45 - sub
+  tls: true
+  skip-cert-verify: true
+  servername: aws92-a1f3.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
+    headers:
+      Host: leviko-se0632.shopingggg.ir
+- name: 🇸🇪 SE 14 - sub
   type: ss
   server: 151.247.88.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇸🇪 SE 15 - sub
+  type: vmess
+  server: 151.247.88.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 16 - sub
+  type: vmess
+  server: 62.93.166.180
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 17 - sub
+  type: ss
+  server: 151.247.88.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 18 - sub
+  type: ss
+  server: 151.247.88.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 19 - sub
+  type: vmess
+  server: 151.247.88.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.87
+- name: 🇸🇪 SE 20 - sub
+  type: ss
+  server: 151.247.88.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 21 - sub
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 22 - sub
+  type: vmess
+  server: 62.93.166.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 23 - sub
+  type: ss
+  server: 138.199.55.248
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 24 - sub
+  type: vmess
+  server: 151.247.88.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.51
+- name: 🇸🇪 SE 25 - sub
+  type: vmess
+  server: 151.247.88.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 26 - sub
+  type: vmess
+  server: 62.93.166.169
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 27 - sub
+  type: ss
+  server: 62.93.166.143
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 28 - sub
+  type: ss
+  server: 151.247.88.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 29 - sub
+  type: vmess
+  server: 45.159.13.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 30 - sub
+  type: vless
+  server: 13.61.204.146
+  port: 443
+  uuid: 63c3eab5-4333-463c-aaff-e2b1dfbadad5
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws92-a1f3.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=u8zmbhdn7zk43f552yzlxctyfd50wgzy5g0hp8amn01wxgymuu39vsvqvvpdot3n
+    headers:
+      Host: aws92-a1f3.ir-learn.com
+- name: 🇸🇪 SE 31 - sub
+  type: ss
+  server: 62.93.166.163
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 32 - sub
+  type: ss
+  server: 151.247.88.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 33 - sub
+  type: ss
+  server: 151.247.88.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 34 - sub
+  type: ss
+  server: 45.159.13.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 35 - sub
+  type: vmess
+  server: 151.247.88.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 36 - sub
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 37 - sub
+  type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 38 - sub
+  type: vmess
+  server: 62.93.166.174
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇸🇪 SE 39 - sub
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 40 - sub
+  type: vless
+  server: 13.63.224.148
+  port: 443
+  uuid: 39934ef3-de9f-479f-870e-17a5bb1d6080
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws20-a6b4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=82588yow2evvxufkicgqw2jt2rylkrayw6d8rfn0nec8vl2vorhvhktq750adlqf
+    headers:
+      Host: 13.63.224.148
+- name: 🇸🇪 SE 41 - sub
+  type: ss
+  server: 151.247.88.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 42 - sub
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -491,9 +461,6 @@ proxy-groups:
   - 🇸🇪 SE 40 - sub
   - 🇸🇪 SE 41 - sub
   - 🇸🇪 SE 42 - sub
-  - 🇸🇪 SE 43 - sub
-  - 🇸🇪 SE 44 - sub
-  - 🇸🇪 SE 45 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -541,8 +508,5 @@ proxy-groups:
   - 🇸🇪 SE 40 - sub
   - 🇸🇪 SE 41 - sub
   - 🇸🇪 SE 42 - sub
-  - 🇸🇪 SE 43 - sub
-  - 🇸🇪 SE 44 - sub
-  - 🇸🇪 SE 45 - sub
 rules:
 - MATCH,PROXIES
