@@ -5,27 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - sub
-  type: ss
-  server: 217.217.207.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇿🇦 ZA 02 - sub
-  type: ss
-  server: 102.209.116.7
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇿🇦 ZA 03 - sub
-  type: ss
-  server: 102.37.156.224
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  udp: true
-- name: 🇿🇦 ZA 04 - sub
   type: vmess
   server: 217.217.207.17
   port: 1270
@@ -36,7 +15,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇿🇦 ZA 05 - sub
+- name: 🇿🇦 ZA 02 - sub
+  type: ss
+  server: 102.37.156.224
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇿🇦 ZA 03 - sub
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -46,7 +32,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 217.217.207.15
+- name: 🇿🇦 ZA 04 - sub
+  type: ss
+  server: 102.209.116.7
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 ZA 05 - sub
+  type: ss
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇿🇦 ZA 06 - sub
   type: vmess
   server: 217.217.207.17
@@ -59,31 +59,6 @@ proxies:
   skip-cert-verify: true
   servername: 217.217.207.17
 - name: 🇿🇦 ZA 07 - sub
-  type: ss
-  server: 217.217.207.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇿🇦 ZA 08 - sub
-  type: vmess
-  server: 217.217.207.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 217.217.207.15
-- name: 🇿🇦 ZA 09 - sub
-  type: ss
-  server: 217.217.207.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇿🇦 ZA 10 - sub
   type: vmess
   server: 217.217.207.8
   port: 1270
@@ -94,6 +69,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.8
+- name: 🇿🇦 ZA 08 - sub
+  type: ss
+  server: 217.217.207.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇿🇦 ZA 09 - sub
+  type: ss
+  server: 217.217.207.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,7 +97,6 @@ proxy-groups:
   - 🇿🇦 ZA 07 - sub
   - 🇿🇦 ZA 08 - sub
   - 🇿🇦 ZA 09 - sub
-  - 🇿🇦 ZA 10 - sub
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -123,6 +111,5 @@ proxy-groups:
   - 🇿🇦 ZA 07 - sub
   - 🇿🇦 ZA 08 - sub
   - 🇿🇦 ZA 09 - sub
-  - 🇿🇦 ZA 10 - sub
 rules:
 - MATCH,PROXIES
